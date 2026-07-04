@@ -35,9 +35,22 @@ weights/
 # Output logs
 *.log
 
+# Claude internal
+.claude/
+
+# Large binary files (dataset zip, random images)
+data.zip
+*.zip
+image.png
+
 # LaTeX build artifacts
 report/latex/*.aux
 report/latex/*.log
 report/latex/*.out
 report/latex/*.toc
 report/latex/*.synctex*
+
+# Word temp files
+~$*
+*.docx
+*.md.tmp
